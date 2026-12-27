@@ -1,0 +1,11 @@
+schema = 1
+id = "com.hihusky.OpenCodeGo"
+runtime_id = "opencode-go"
+kind = "provider"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "98d6ba4068d7c591a1d30c1b622657a6c816dd9a68f22ca1ee7c2457905269a7"
+
+[files]
+"provider.toml" = "b0f2436dbdf8c3bf06735c4ab49e7d56a4688189835b3c1af7f97ac2cf578b7c"
+"plugin.wasm" = "00072d2ce8d2f927968768d0f05702125daf1e7bdb43d12ace20a2fa4227d608"
