@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.OpenCodeGo"
+id = "io.github.runnuo.OpenCodeGo"
 runtime_id = "opencode-go"
 kind = "provider"
 version = "0.0.1"

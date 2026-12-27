@@ -2,7 +2,7 @@
 
 OpenCode Go subscription surface (opencode.ai/zen/go/v1) with portable Responses & usage quota
 
-This repository maintains the Nuo Hub distribution recipe for `com.hihusky.OpenCodeGo` on Linux x86-64. Desktop identifies this package as `opencode-go`. The publisher maintains the implementation separately.
+This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.OpenCodeGo` on Linux x86-64. Desktop identifies this package as `opencode-go`. The publisher maintains the implementation separately.
 
 - [Package recipe](package.toml) records the runtime ID, version, server digest and content hashes.
 - [Listing](metainfo.toml) supplies the display name, summary and developer namespace.
